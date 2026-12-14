@@ -1,0 +1,1 @@
+Official knowledge base documenting BARAKA LEE LIMITED's proposed technology ecosystem, digital infrastructure strategy, engineering architecture, investment framework, technology campus planning, cybersecurity, AI, digital education, and strategic alignment with Tanzania's digital sovereignty objectives.
